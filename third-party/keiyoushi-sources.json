@@ -9,11 +9,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/dragonballmultiverse/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-all.dragonballmultiverse-v1.6.1.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-all.dragonballmultiverse-xcmtra-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -249,11 +249,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/namicomi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-all.namicomi-v1.6.3.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-all.namicomi-xcmtra-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -435,11 +435,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/areamanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.areamanga-v1.6.5.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.areamanga-xcmtra-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -459,11 +459,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/azora/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.azora-v1.6.75.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.azora-xcmtra-v1.6.76.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106075",
-        "versionName": "1.6.75",
+        "versionCode": "106076",
+        "versionName": "1.6.76",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -483,11 +483,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/comicsgate/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.comicsgate-v1.6.1.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.comicsgate-xcmtra-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -507,11 +507,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hizomanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.hizomanga-v1.6.63.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.hizomanga-xcmtra-v1.6.64.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106063",
-        "versionName": "1.6.63",
+        "versionCode": "106064",
+        "versionName": "1.6.64",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -531,11 +531,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/kawiimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.kawiimanga-v1.6.5.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.kawiimanga-xcmtra-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -555,11 +555,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/manga3asq/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.manga3asq-v1.6.67.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.manga3asq-xcmtra-v1.6.68.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106068",
+        "versionName": "1.6.68",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -579,11 +579,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangadar/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.mangadar-v1.6.3.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.mangadar-xcmtra-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -603,11 +603,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangaspark/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.mangaspark-v1.6.70.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.mangaspark-xcmtra-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -627,11 +627,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/onma/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.onma-v1.6.2.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.onma-xcmtra-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -651,11 +651,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/teamx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.teamx-v1.6.35.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.teamx-xcmtra-v1.6.36.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106035",
-        "versionName": "1.6.35",
+        "versionCode": "106036",
+        "versionName": "1.6.36",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -675,11 +675,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arabshentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.arabshentai-v1.6.2.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.arabshentai-xcmtra-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -699,11 +699,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.arhentai-v1.6.62.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.arhentai-xcmtra-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -723,11 +723,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hentailek/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.hentailek-v1.6.3.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.hentailek-xcmtra-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

@@ -54,6 +54,6 @@ https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/index.pb
 | القصص المصوّرة | ComicsGate، Dragon Ball Multiverse، NamiComi |
 | للبالغين (+18) | AR Hentai، Arabs Hentai، Hentai Lek |
 
-الإضافات الخمس عشرة من [Keiyoushi Extensions](https://github.com/keiyoushi/extensions-source) بترخيص Apache 2.0. أُعيد توقيع ملفات JAR بمفتاح Xcmtra من دون تعديل كود الإضافات. تبقى الأيقونات على روابطها الأصلية. راجع [رخصة Keiyoushi](third-party/keiyoushi-LICENSE.txt) و[بيانات الإصدارات الأصلية](third-party/keiyoushi-sources.json).
+الإضافات الخمس عشرة من [Keiyoushi Extensions](https://github.com/keiyoushi/extensions-source) بترخيص Apache 2.0. أُعيد توقيع ملفات JAR بمفتاح Xcmtra، ولكل إضافة أسماء فريدة لفئاتها الداخلية لمنع تعارض التحميل. أداة إعادة تسمية الفئات موجودة في `tools/IsolateJar.java`. تبقى الأيقونات على روابطها الأصلية. راجع [رخصة Keiyoushi](third-party/keiyoushi-LICENSE.txt) و[بيانات الإصدارات الأصلية](third-party/keiyoushi-sources.json).
 
 حدّث قائمة **Xcmtra** داخل Tachimanga. إذا سبق تثبيت إضافة من مستودع آخر وظهر تعارض في التوقيع عند تحديثها، احتفظ بالنسخة العاملة حتى تتأكد من حفظ مكتبتك. يمكنك إزالة مستودع قديم بعد التأكد من أن كل الإضافات التي تحتاجها موجودة في Xcmtra وأنها تفتح فصولها. إذا أردت إعادة بناء الفهرس بمفتاح مختلف، أعد توقيع ملفات JAR الخمسة عشر وحدّث بصمة المفتاح في ملف بياناتها أولًا.
