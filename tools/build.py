@@ -31,6 +31,15 @@ DEPENDENCIES = {
     "jsoup.jar": MAVEN + "org/jsoup/jsoup/1.18.3/jsoup-1.18.3.jar",
 }
 
+DEPENDENCY_SHA256 = {
+    "api.aar": "942a7433346117f19554fd2e67a27f56e11d1061a5cfbb89a01314190b916d09",
+    "android.jar": "84072541cbb711eff89f7277100ff854929a446dba7ceb1b195c340e0b4fd3cb",
+    "okhttp.jar": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0",
+    "okio.jar": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412",
+    "kotlin.jar": "f9cdcdbff1f5de85380ae526977e683726c2aa42db1ed6e6e50ae89e496e95fd",
+    "jsoup.jar": "5be1ccd3228ae5fd6eed1bd6d827bac2bc65b91c20e9957d16ea65f739f15302",
+}
+
 def run(*args, **kwargs):
     return subprocess.run(args, check=True, **kwargs)
 
@@ -63,15 +72,22 @@ def build(source=SOURCE, filename=FILENAME):
     dependencies.mkdir(parents=True, exist_ok=True)
     for name, url in DEPENDENCIES.items():
         path = dependencies / name
-        if not path.exists():
+        if path.exists():
+            data = path.read_bytes()
+        else:
             with urllib.request.urlopen(url, timeout=45) as response:
-                path.write_bytes(response.read())
+                data = response.read()
+        if hashlib.sha256(data).hexdigest() != DEPENDENCY_SHA256[name]:
+            raise SystemExit(f"Dependency checksum mismatch: {name}")
+        if not path.exists():
+            path.write_bytes(data)
     with ZipFile(dependencies / "api.aar") as archive:
         (dependencies / "api.jar").write_bytes(archive.read("classes.jar"))
 
     unsigned = BUILD / filename
     java_files = sorted(source.rglob("*.java"))
-    classpath = os.pathsep.join(str(path) for path in sorted(dependencies.glob("*.jar")))
+    jar_names = ["api.jar", *(name for name in DEPENDENCIES if name.endswith(".jar"))]
+    classpath = os.pathsep.join(str(dependencies / name) for name in jar_names)
     with tempfile.TemporaryDirectory(dir=BUILD) as class_dir:
         classes = Path(class_dir)
         run("java", "-m", "jdk.compiler/com.sun.tools.javac.Main", "-source", "11", "-target", "11",
@@ -101,6 +117,7 @@ def write_index(fingerprint):
     sys.path.insert(0, str(BUILD))
     import index_pb2
     from google.protobuf.json_format import MessageToJson, ParseDict
+    from verify import verify
 
     index = index_pb2.Index(name="Xcmtra", badgeLabel="AR", signingKey=fingerprint)
     index.contact.website = "https://github.com/Xcmtra/Xcmtra"
@@ -118,6 +135,7 @@ def write_index(fingerprint):
             raise ValueError("The curated JARs and UniManga must use the same signing key.")
         for item in curated["entries"]:
             ParseDict(item["extension"], index.extensionList.extensions.add())
+    verify(index)
     binary = index.SerializeToString()
     decoded = index_pb2.Index.FromString(binary)
     assert decoded == index and decoded.extensionList.extensions[0].resources.HasField("apkUrl")

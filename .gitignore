@@ -6,3 +6,9 @@ local.properties
 *.keystore
 *.p12
 .DS_Store
+*.pem
+*.key
+development-password
+.env
+.env.*
+__pycache__/
