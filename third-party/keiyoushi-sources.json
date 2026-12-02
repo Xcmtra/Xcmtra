@@ -666,6 +666,78 @@
           }
         ]
       }
+    },
+    {
+      "upstreamJar": "https://github.com/keiyoushi/extensions/releases/download/9f70fab/tachiyomi-ar.arabshentai-v1.6.2.jar",
+      "extension": {
+        "name": "Arabs Hentai",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arabshentai",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arabshentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.arabshentai-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3472625749271868375",
+            "name": "هنتاي العرب",
+            "language": "ar",
+            "homeUrl": "https://arabshentai.com"
+          }
+        ]
+      }
+    },
+    {
+      "upstreamJar": "https://github.com/keiyoushi/extensions/releases/download/0793b1b/tachiyomi-ar.arhentai-v1.6.62.jar",
+      "extension": {
+        "name": "AR Hentai",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.arhentai",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/arhentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.arhentai-v1.6.62.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106062",
+        "versionName": "1.6.62",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7652862112029693411",
+            "name": "آر هنتاي",
+            "language": "ar",
+            "homeUrl": "https://arhentai.net"
+          }
+        ]
+      }
+    },
+    {
+      "upstreamJar": "https://github.com/keiyoushi/extensions/releases/download/b4f9106-0/tachiyomi-ar.hentailek-v1.6.3.jar",
+      "extension": {
+        "name": "Hentai Lek",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.hentailek",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hentailek/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.hentailek-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1258840903039841012",
+            "name": "هنتاي ليك",
+            "language": "ar",
+            "homeUrl": "https://hentailek.com"
+          }
+        ]
+      }
     }
   ]
 }
