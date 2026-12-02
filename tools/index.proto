@@ -41,7 +41,8 @@ message Extension {
 }
 
 message Resources {
-  string apkUrl = 1;
+  // Tachimanga requires this field on the wire, even for a JAR-only extension.
+  optional string apkUrl = 1;
   string iconUrl = 2;
   string jarUrl = 501;
 }

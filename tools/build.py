@@ -103,10 +103,13 @@ def write_index(fingerprint):
         name="UniManga", packageName=PACKAGE, extensionLib="1.6", versionCode=CODE,
         versionName=VERSION, contentWarning=index_pb2.CONTENT_WARNING_MIXED,
     )
+    extension.resources.apkUrl = ""
+    extension.resources.iconUrl = f"{REPO_URL}/icon/{PACKAGE}.png"
     extension.resources.jarUrl = f"{REPO_URL}/jar/{FILENAME}"
     extension.sources.add(id=SOURCE_ID, name="UniManga", language="ar", homeUrl="https://unimanga.net")
     binary = index.SerializeToString()
-    assert index_pb2.Index.FromString(binary) == index
+    decoded = index_pb2.Index.FromString(binary)
+    assert decoded == index and decoded.extensionList.extensions[0].resources.HasField("apkUrl")
     (ROOT / "index.pb").write_bytes(binary)
     json_index = json.loads(MessageToJson(index))
     (ROOT / "index.json").write_text(json.dumps(json_index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

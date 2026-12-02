@@ -11,6 +11,8 @@
         "name": "UniManga",
         "packageName": "eu.kanade.tachiyomi.extension.ar.unimanga",
         "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/icon/eu.kanade.tachiyomi.extension.ar.unimanga.png",
           "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/xcmtra-unimanga-1.6.1.jar"
         },
         "extensionLib": "1.6",
