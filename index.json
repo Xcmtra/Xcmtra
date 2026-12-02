@@ -1,0 +1,31 @@
+{
+  "name": "Xcmtra",
+  "badgeLabel": "AR",
+  "signingKey": "e575e316f25c470e843c87a79bc87adbab29f488de86c4326c2de8eb35407bdb",
+  "contact": {
+    "website": "https://github.com/Xcmtra/Xcmtra"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "UniManga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.unimanga",
+        "resources": {
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/xcmtra-unimanga-1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "471204591584820041",
+            "name": "UniManga",
+            "language": "ar",
+            "homeUrl": "https://unimanga.net"
+          }
+        ]
+      }
+    ]
+  }
+}

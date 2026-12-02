@@ -1,0 +1,116 @@
+"""Compile and sign the UniManga JAR and generate Xcmtra's Protobuf index locally."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import secrets
+import subprocess
+import sys
+import urllib.request
+from zipfile import ZIP_DEFLATED, ZipFile
+
+ROOT = Path(__file__).resolve().parents[1]
+BUILD = ROOT / "build"
+SOURCE = ROOT / "src/ar/unimanga"
+PACKAGE = "eu.kanade.tachiyomi.extension.ar.unimanga"
+VERSION = "1.6.1"
+CODE = 106001
+SOURCE_ID = 471204591584820041
+FILENAME = f"xcmtra-unimanga-{VERSION}.jar"
+MAVEN = "https://repo.maven.apache.org/maven2/"
+REPO_URL = "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main"
+
+DEPENDENCIES = {
+    "api.aar": "https://jitpack.io/com/github/keiyoushi/extensions-lib/42255ee5fa/extensions-lib-42255ee5fa.aar",
+    "android.jar": MAVEN + "com/google/android/android/4.1.1.4/android-4.1.1.4.jar",
+    "okhttp.jar": MAVEN + "com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0.jar",
+    "okio.jar": MAVEN + "com/squareup/okio/okio-jvm/3.6.0/okio-jvm-3.6.0.jar",
+    "kotlin.jar": MAVEN + "org/jetbrains/kotlin/kotlin-stdlib/1.9.25/kotlin-stdlib-1.9.25.jar",
+    "jsoup.jar": MAVEN + "org/jsoup/jsoup/1.18.3/jsoup-1.18.3.jar",
+}
+
+def run(*args, **kwargs):
+    return subprocess.run(args, check=True, **kwargs)
+
+def signing_environment():
+    env = os.environ.copy()
+    supplied_key = env.get("XCMTRA_KEYSTORE")
+    if supplied_key:
+        if not env.get("XCMTRA_KEY_PASSWORD"):
+            raise SystemExit("Set XCMTRA_KEY_PASSWORD for the supplied keystore.")
+        return Path(supplied_key).resolve(), env.get("XCMTRA_KEY_ALIAS", "xcmtra"), env
+
+    key = BUILD / "development.p12"
+    password = BUILD / "development-password"
+    if not password.exists() and key.exists():
+        raise SystemExit("Missing password for the existing development signing key.")
+    if not password.exists():
+        password.touch(mode=0o600)
+        password.write_text(secrets.token_urlsafe(32), encoding="utf-8")
+    env["XCMTRA_KEY_PASSWORD"] = password.read_text(encoding="utf-8")
+    if not key.exists():
+        run("keytool", "-genkeypair", "-keystore", str(key), "-storetype", "PKCS12",
+            "-alias", "xcmtra", "-storepass:env", "XCMTRA_KEY_PASSWORD",
+            "-dname", "CN=Xcmtra development", "-keyalg", "RSA", "-keysize", "2048",
+            "-validity", "3650", env=env)
+        key.chmod(0o600)
+    return key, "xcmtra", env
+
+def build():
+    dependencies = BUILD / "deps"
+    dependencies.mkdir(parents=True, exist_ok=True)
+    for name, url in DEPENDENCIES.items():
+        path = dependencies / name
+        if not path.exists():
+            with urllib.request.urlopen(url, timeout=45) as response:
+                path.write_bytes(response.read())
+    with ZipFile(dependencies / "api.aar") as archive:
+        (dependencies / "api.jar").write_bytes(archive.read("classes.jar"))
+
+    classes = BUILD / "classes"
+    java_files = sorted(SOURCE.rglob("*.java"))
+    classpath = os.pathsep.join(str(path) for path in sorted(dependencies.glob("*.jar")))
+    run("java", "-m", "jdk.compiler/com.sun.tools.javac.Main", "-source", "11", "-target", "11",
+        "-Xlint:-options", "-encoding", "UTF-8", "-proc:none", "-cp", classpath,
+        "-d", str(classes), *(str(path) for path in java_files))
+
+    unsigned = BUILD / FILENAME
+    with ZipFile(unsigned, "w", ZIP_DEFLATED) as archive:
+        archive.write(SOURCE / "AndroidManifest.xml", "AndroidManifest.xml")
+        for path in sorted(classes.rglob("*.class")):
+            archive.write(path, path.relative_to(classes))
+
+    key, alias, env = signing_environment()
+    signed = ROOT / "jar" / FILENAME
+    signed.parent.mkdir(exist_ok=True)
+    run("java", "-m", "jdk.jartool/sun.security.tools.jarsigner.Main", "-keystore", str(key),
+        "-storepass:env", "XCMTRA_KEY_PASSWORD", "-sigfile", "CERT", "-signedjar", str(signed),
+        str(unsigned), alias, env=env)
+    certificate = run("keytool", "-exportcert", "-alias", alias, "-keystore", str(key),
+                      "-storepass:env", "XCMTRA_KEY_PASSWORD", env=env, capture_output=True).stdout
+    return hashlib.sha256(certificate).hexdigest()
+
+def write_index(fingerprint):
+    run(sys.executable, "-m", "grpc_tools.protoc", "-I", str(ROOT / "tools"),
+        "--python_out=" + str(BUILD), str(ROOT / "tools/index.proto"))
+    sys.path.insert(0, str(BUILD))
+    import index_pb2
+    from google.protobuf.json_format import MessageToJson
+
+    index = index_pb2.Index(name="Xcmtra", badgeLabel="AR", signingKey=fingerprint)
+    index.contact.website = "https://github.com/Xcmtra/Xcmtra"
+    extension = index.extensionList.extensions.add(
+        name="UniManga", packageName=PACKAGE, extensionLib="1.6", versionCode=CODE,
+        versionName=VERSION, contentWarning=index_pb2.CONTENT_WARNING_MIXED,
+    )
+    extension.resources.jarUrl = f"{REPO_URL}/jar/{FILENAME}"
+    extension.sources.add(id=SOURCE_ID, name="UniManga", language="ar", homeUrl="https://unimanga.net")
+    binary = index.SerializeToString()
+    assert index_pb2.Index.FromString(binary) == index
+    (ROOT / "index.pb").write_bytes(binary)
+    json_index = json.loads(MessageToJson(index))
+    (ROOT / "index.json").write_text(json.dumps(json_index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+if __name__ == "__main__":
+    import grpc_tools  # Ensure the index compiler is available before modifying build outputs.
+    write_index(build())
