@@ -43,3 +43,16 @@ https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/index.pb
 بعد إضافة المستودع، اختر **UniManga** من قائمة إضافاته. إذا ثبّتَّ ملف الإضافة محليًا، يمكنك متابعة القراءة من **تصفح ← المصادر ← UniManga**. [دليل مستودعات Tachimanga](https://tachimanga.app/help/guides/repositories.html).
 
 مخطط الفهرس من [Keiyoushi Extensions Source](https://github.com/keiyoushi/extensions-source/blob/main/.github/scripts/index.proto)، المبني على مخطط Tachiyomix.
+
+## المصادر المضافة
+
+يضم Xcmtra إضافة **UniManga** و12 إضافة عربية أو متعددة اللغات تشمل العربية:
+
+| القسم | المصادر |
+| --- | --- |
+| مانغا ومانهوا ومانها | 3asq، Area Manga، Azora، HizoManga، Kawii Manga، MangaDar، MangaSpark، Onma، Team X |
+| القصص المصوّرة | ComicsGate، Dragon Ball Multiverse، NamiComi |
+
+الإضافات الاثنتا عشرة من [Keiyoushi Extensions](https://github.com/keiyoushi/extensions-source) بترخيص Apache 2.0. أُعيد توقيع ملفات JAR بمفتاح Xcmtra من دون تعديل كود الإضافات. تبقى الأيقونات على روابطها الأصلية. راجع [رخصة Keiyoushi](third-party/keiyoushi-LICENSE.txt) و[بيانات الإصدارات الأصلية](third-party/keiyoushi-sources.json).
+
+حدّث قائمة **Xcmtra** داخل Tachimanga. إذا سبق تثبيت إضافة من مستودع آخر وظهر تعارض في التوقيع عند تحديثها، احتفظ بالنسخة العاملة حتى تتأكد من حفظ مكتبتك. يمكنك إزالة مستودع قديم بعد التأكد من أن كل الإضافات التي تحتاجها موجودة في Xcmtra وأنها تفتح فصولها. إذا أردت إعادة بناء الفهرس بمفتاح مختلف، أعد توقيع ملفات JAR الاثني عشر وحدّث بصمة المفتاح في ملف بياناتها أولًا.

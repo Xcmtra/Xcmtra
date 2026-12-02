@@ -19,6 +19,7 @@ SOURCE_ID = 471204591584820041
 FILENAME = f"xcmtra-unimanga-{VERSION}.jar"
 MAVEN = "https://repo.maven.apache.org/maven2/"
 REPO_URL = "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main"
+CURATED = ROOT / "third-party/keiyoushi-sources.json"
 
 DEPENDENCIES = {
     "api.aar": "https://jitpack.io/com/github/keiyoushi/extensions-lib/42255ee5fa/extensions-lib-42255ee5fa.aar",
@@ -83,19 +84,22 @@ def build():
     key, alias, env = signing_environment()
     signed = ROOT / "jar" / FILENAME
     signed.parent.mkdir(exist_ok=True)
+    certificate = run("keytool", "-exportcert", "-alias", alias, "-keystore", str(key),
+                      "-storepass:env", "XCMTRA_KEY_PASSWORD", env=env, capture_output=True).stdout
+    fingerprint = hashlib.sha256(certificate).hexdigest()
+    if CURATED.exists() and json.loads(CURATED.read_text(encoding="utf-8"))["signingKey"] != fingerprint:
+        raise SystemExit("The curated JARs use a different signing key. Re-sign them before rebuilding this index.")
     run("java", "-m", "jdk.jartool/sun.security.tools.jarsigner.Main", "-keystore", str(key),
         "-storepass:env", "XCMTRA_KEY_PASSWORD", "-sigfile", "CERT", "-signedjar", str(signed),
         str(unsigned), alias, env=env)
-    certificate = run("keytool", "-exportcert", "-alias", alias, "-keystore", str(key),
-                      "-storepass:env", "XCMTRA_KEY_PASSWORD", env=env, capture_output=True).stdout
-    return hashlib.sha256(certificate).hexdigest()
+    return fingerprint
 
 def write_index(fingerprint):
     run(sys.executable, "-m", "grpc_tools.protoc", "-I", str(ROOT / "tools"),
         "--python_out=" + str(BUILD), str(ROOT / "tools/index.proto"))
     sys.path.insert(0, str(BUILD))
     import index_pb2
-    from google.protobuf.json_format import MessageToJson
+    from google.protobuf.json_format import MessageToJson, ParseDict
 
     index = index_pb2.Index(name="Xcmtra", badgeLabel="AR", signingKey=fingerprint)
     index.contact.website = "https://github.com/Xcmtra/Xcmtra"
@@ -107,6 +111,12 @@ def write_index(fingerprint):
     extension.resources.iconUrl = f"{REPO_URL}/icon/{PACKAGE}.png"
     extension.resources.jarUrl = f"{REPO_URL}/jar/{FILENAME}"
     extension.sources.add(id=SOURCE_ID, name="UniManga", language="ar", homeUrl="https://unimanga.net")
+    if CURATED.exists():
+        curated = json.loads(CURATED.read_text(encoding="utf-8"))
+        if curated["signingKey"] != fingerprint:
+            raise ValueError("The curated JARs and UniManga must use the same signing key.")
+        for item in curated["entries"]:
+            ParseDict(item["extension"], index.extensionList.extensions.add())
     binary = index.SerializeToString()
     decoded = index_pb2.Index.FromString(binary)
     assert decoded == index and decoded.extensionList.extensions[0].resources.HasField("apkUrl")

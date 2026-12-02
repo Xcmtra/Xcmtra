@@ -27,6 +27,636 @@
             "homeUrl": "https://unimanga.net"
           }
         ]
+      },
+      {
+        "name": "Dragon Ball Multiverse",
+        "packageName": "eu.kanade.tachiyomi.extension.all.dragonballmultiverse",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/dragonballmultiverse/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-all.dragonballmultiverse-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5855032551259176250",
+            "name": "Dragon Ball Multiverse",
+            "language": "en",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "7989144075938821809",
+            "name": "Dragon Ball Multiverse",
+            "language": "fr",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "2033023429560344772",
+            "name": "Dragon Ball Multiverse",
+            "language": "ja",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "4903395296014438593",
+            "name": "Dragon Ball Multiverse",
+            "language": "zh",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "2743233241005498558",
+            "name": "Dragon Ball Multiverse",
+            "language": "es",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "8107468051584194246",
+            "name": "Dragon Ball Multiverse",
+            "language": "it",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "5511951724437637256",
+            "name": "Dragon Ball Multiverse",
+            "language": "pt",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "7576053878109850761",
+            "name": "Dragon Ball Multiverse",
+            "language": "de",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "8371548443782837856",
+            "name": "Dragon Ball Multiverse",
+            "language": "pl",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "5007169057258882420",
+            "name": "Dragon Ball Multiverse",
+            "language": "nl",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "7492246554765916610",
+            "name": "Dragon Ball Multiverse",
+            "language": "tr",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "1618337326936347760",
+            "name": "Dragon Ball Multiverse",
+            "language": "pt-BR",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "525585394857906081",
+            "name": "Dragon Ball Multiverse",
+            "language": "hu",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "4704003050199034697",
+            "name": "Dragon Ball Multiverse",
+            "language": "ga",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "8851885792094862644",
+            "name": "Dragon Ball Multiverse",
+            "language": "ca",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "6890714885948456521",
+            "name": "Dragon Ball Multiverse",
+            "language": "no",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "7944056408443917590",
+            "name": "Dragon Ball Multiverse",
+            "language": "ru",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "2620385605605077513",
+            "name": "Dragon Ball Multiverse",
+            "language": "ro",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "5961569572141989337",
+            "name": "Dragon Ball Multiverse",
+            "language": "eu",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "5710504167796125606",
+            "name": "Dragon Ball Multiverse",
+            "language": "lt",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "8978307150219982189",
+            "name": "Dragon Ball Multiverse",
+            "language": "hr",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "2035574753584485369",
+            "name": "Dragon Ball Multiverse",
+            "language": "ko",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "3125099729987730580",
+            "name": "Dragon Ball Multiverse",
+            "language": "fi",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "5131201512681860705",
+            "name": "Dragon Ball Multiverse",
+            "language": "he",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "4845919081798207608",
+            "name": "Dragon Ball Multiverse",
+            "language": "bg",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "1446884092638094471",
+            "name": "Dragon Ball Multiverse",
+            "language": "sv",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "9218696211252404910",
+            "name": "Dragon Ball Multiverse",
+            "language": "el",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "4156406679136971778",
+            "name": "Dragon Ball Multiverse",
+            "language": "es-419",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "3744905183009204736",
+            "name": "Dragon Ball Multiverse",
+            "language": "ar",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "3217346477673086342",
+            "name": "Dragon Ball Multiverse",
+            "language": "fil",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "4102859909531263289",
+            "name": "Dragon Ball Multiverse",
+            "language": "la",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "3145772760974227844",
+            "name": "Dragon Ball Multiverse",
+            "language": "da",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "8542101819541236153",
+            "name": "Dragon Ball Multiverse",
+            "language": "co",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "1106049048608045535",
+            "name": "Dragon Ball Multiverse",
+            "language": "br",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "6824599919928625662",
+            "name": "Dragon Ball Multiverse",
+            "language": "vec",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "8795012289956874023",
+            "name": "Dragon Ball Multiverse",
+            "language": "lmo",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          },
+          {
+            "id": "5582703984897222132",
+            "name": "Dragon Ball Multiverse Parody",
+            "language": "fr",
+            "homeUrl": "https://www.dragonball-multiverse.com"
+          }
+        ]
+      },
+      {
+        "name": "NamiComi",
+        "packageName": "eu.kanade.tachiyomi.extension.all.namicomi",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/all/namicomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-all.namicomi-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6815287454679474132",
+            "name": "NamiComi",
+            "language": "en",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "7830959603474646022",
+            "name": "NamiComi",
+            "language": "ar",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "7871287213449294583",
+            "name": "NamiComi",
+            "language": "bg",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "5335008997233394468",
+            "name": "NamiComi",
+            "language": "ca",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "1163192659786040070",
+            "name": "NamiComi",
+            "language": "zh-Hans",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "7859611418350123856",
+            "name": "NamiComi",
+            "language": "zh-Hant",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "2037282477963681758",
+            "name": "NamiComi",
+            "language": "cs",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "7548417938714777333",
+            "name": "NamiComi",
+            "language": "da",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "7846542287071503597",
+            "name": "NamiComi",
+            "language": "fil",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "2688801006759321823",
+            "name": "NamiComi",
+            "language": "fr",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "6619013782987672377",
+            "name": "NamiComi",
+            "language": "de",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "961340698570426919",
+            "name": "NamiComi",
+            "language": "he",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "5974308089281665684",
+            "name": "NamiComi",
+            "language": "hi",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "7787558791584052317",
+            "name": "NamiComi",
+            "language": "hu",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "1325956500558078102",
+            "name": "NamiComi",
+            "language": "id",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "5975471501347973768",
+            "name": "NamiComi",
+            "language": "it",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "6873060443067341608",
+            "name": "NamiComi",
+            "language": "ja",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "1524915323009957887",
+            "name": "NamiComi",
+            "language": "ko",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "6113965282317121452",
+            "name": "NamiComi",
+            "language": "ms",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "5296681357952677059",
+            "name": "NamiComi",
+            "language": "pl",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "1401973320108574400",
+            "name": "NamiComi",
+            "language": "pt-BR",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "4804474291848639489",
+            "name": "NamiComi",
+            "language": "pt",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "296214928329015811",
+            "name": "NamiComi",
+            "language": "ru",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "3720618907480183068",
+            "name": "NamiComi",
+            "language": "es-419",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "7482985666811016125",
+            "name": "NamiComi",
+            "language": "es",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "6825567325220655211",
+            "name": "NamiComi",
+            "language": "th",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "1404231504220588104",
+            "name": "NamiComi",
+            "language": "tr",
+            "homeUrl": "https://namicomi.com"
+          },
+          {
+            "id": "7458865308108369667",
+            "name": "NamiComi",
+            "language": "uk",
+            "homeUrl": "https://namicomi.com"
+          }
+        ]
+      },
+      {
+        "name": "Area Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.areamanga",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/areamanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.areamanga-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8112280317896333809",
+            "name": "أريا مانجا",
+            "language": "ar",
+            "homeUrl": "https://ar.kenmanga.com"
+          }
+        ]
+      },
+      {
+        "name": "Azora",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.azora",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/azora/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.azora-v1.6.75.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106075",
+        "versionName": "1.6.75",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2482399499047903203",
+            "name": "Azora",
+            "language": "ar",
+            "homeUrl": "https://azorafly.com"
+          }
+        ]
+      },
+      {
+        "name": "ComicsGate",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.comicsgate",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/comicsgate/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.comicsgate-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8305275160230214656",
+            "name": "ComicsGate",
+            "language": "ar",
+            "homeUrl": "https://www.comicsgate.net"
+          }
+        ]
+      },
+      {
+        "name": "HizoManga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.hizomanga",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hizomanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.hizomanga-v1.6.63.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4177563748162518441",
+            "name": "Hizo Manga",
+            "language": "ar",
+            "homeUrl": "https://hizomanga.net"
+          }
+        ]
+      },
+      {
+        "name": "Kawii Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.kawiimanga",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/kawiimanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.kawiimanga-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5037404094705788694",
+            "name": "Kawii Manga",
+            "language": "ar",
+            "homeUrl": "https://kawaiimanga.org"
+          }
+        ]
+      },
+      {
+        "name": "3asq",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.manga3asq",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/manga3asq/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.manga3asq-v1.6.67.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106067",
+        "versionName": "1.6.67",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1073624495230267708",
+            "name": "مانجا العاشق",
+            "language": "ar",
+            "homeUrl": "https://3asq.online"
+          }
+        ]
+      },
+      {
+        "name": "MangaDar",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangadar",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangadar/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.mangadar-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3975276517041363504",
+            "name": "MangaDar",
+            "language": "ar",
+            "homeUrl": "https://mangadar.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaSpark",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.mangaspark",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/mangaspark/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.mangaspark-v1.6.70.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106070",
+        "versionName": "1.6.70",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2436176998646301840",
+            "name": "MangaSpark",
+            "language": "ar",
+            "homeUrl": "https://sparkmanga.net"
+          }
+        ]
+      },
+      {
+        "name": "Onma",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.onma",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/onma/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.onma-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "335499577904379512",
+            "name": "مانجا اون لاين",
+            "language": "ar",
+            "homeUrl": "https://www.onma.me"
+          }
+        ]
+      },
+      {
+        "name": "Team X",
+        "packageName": "eu.kanade.tachiyomi.extension.ar.teamx",
+        "resources": {
+          "apkUrl": "",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/teamx/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.teamx-v1.6.35.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106035",
+        "versionName": "1.6.35",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4110737012647435874",
+            "name": "Team X",
+            "language": "ar",
+            "homeUrl": "https://olympustaff.com"
+          }
+        ]
       }
     ]
   }
