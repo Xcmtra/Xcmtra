@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="eu.kanade.tachiyomi.extension.ar.hentailek"
+    android:versionCode="106005" android:versionName="1.6.5">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="37" />
+    <uses-feature android:name="tachiyomi.extension" />
+    <application android:label="Tachiyomi: Hentai Lek" android:allowBackup="false">
+        <meta-data android:name="tachiyomix.name" android:value="Hentai Lek" />
+        <meta-data android:name="tachiyomi.extension.class" android:value="eu.kanade.tachiyomi.extension.ar.hentailek.HentaiLek" />
+        <meta-data android:name="tachiyomi.extension.nsfw" android:value="1" />
+        <meta-data android:name="tachiyomix.contentWarning" android:value="2" />
+        <meta-data android:name="tachiyomix.extensionLib" android:value="1.6" />
+    </application>
+</manifest>

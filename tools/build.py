@@ -6,6 +6,7 @@ from pathlib import Path
 import secrets
 import subprocess
 import sys
+import tempfile
 import urllib.request
 from zipfile import ZIP_DEFLATED, ZipFile
 
@@ -57,7 +58,7 @@ def signing_environment():
         key.chmod(0o600)
     return key, "xcmtra", env
 
-def build():
+def build(source=SOURCE, filename=FILENAME):
     dependencies = BUILD / "deps"
     dependencies.mkdir(parents=True, exist_ok=True)
     for name, url in DEPENDENCIES.items():
@@ -68,21 +69,21 @@ def build():
     with ZipFile(dependencies / "api.aar") as archive:
         (dependencies / "api.jar").write_bytes(archive.read("classes.jar"))
 
-    classes = BUILD / "classes"
-    java_files = sorted(SOURCE.rglob("*.java"))
+    unsigned = BUILD / filename
+    java_files = sorted(source.rglob("*.java"))
     classpath = os.pathsep.join(str(path) for path in sorted(dependencies.glob("*.jar")))
-    run("java", "-m", "jdk.compiler/com.sun.tools.javac.Main", "-source", "11", "-target", "11",
-        "-Xlint:-options", "-encoding", "UTF-8", "-proc:none", "-cp", classpath,
-        "-d", str(classes), *(str(path) for path in java_files))
-
-    unsigned = BUILD / FILENAME
-    with ZipFile(unsigned, "w", ZIP_DEFLATED) as archive:
-        archive.write(SOURCE / "AndroidManifest.xml", "AndroidManifest.xml")
-        for path in sorted(classes.rglob("*.class")):
-            archive.write(path, path.relative_to(classes))
+    with tempfile.TemporaryDirectory(dir=BUILD) as class_dir:
+        classes = Path(class_dir)
+        run("java", "-m", "jdk.compiler/com.sun.tools.javac.Main", "-source", "11", "-target", "11",
+            "-Xlint:-options", "-encoding", "UTF-8", "-proc:none", "-cp", classpath,
+            "-d", str(classes), *(str(path) for path in java_files))
+        with ZipFile(unsigned, "w", ZIP_DEFLATED) as archive:
+            archive.write(source / "AndroidManifest.xml", "AndroidManifest.xml")
+            for path in sorted(classes.rglob("*.class")):
+                archive.write(path, path.relative_to(classes))
 
     key, alias, env = signing_environment()
-    signed = ROOT / "jar" / FILENAME
+    signed = ROOT / "jar" / filename
     signed.parent.mkdir(exist_ok=True)
     certificate = run("keytool", "-exportcert", "-alias", alias, "-keystore", str(key),
                       "-storepass:env", "XCMTRA_KEY_PASSWORD", env=env, capture_output=True).stdout
@@ -126,4 +127,9 @@ def write_index(fingerprint):
 
 if __name__ == "__main__":
     import grpc_tools  # Ensure the index compiler is available before modifying build outputs.
-    write_index(build())
+    if sys.argv[1:] == ["hentailek"]:
+        write_index(build(ROOT / "src/ar/hentailek", "xcmtra-hentailek-1.6.5.jar"))
+    elif not sys.argv[1:]:
+        write_index(build())
+    else:
+        raise SystemExit("Usage: python tools/build.py [hentailek]")

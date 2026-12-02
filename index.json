@@ -706,11 +706,11 @@
         "resources": {
           "apkUrl": "",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ar/hentailek/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/tachiyomi-ar.hentailek-xcmtra-v1.6.4.jar"
+          "jarUrl": "https://raw.githubusercontent.com/Xcmtra/Xcmtra/main/jar/xcmtra-hentailek-1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
